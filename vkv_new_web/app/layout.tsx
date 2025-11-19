@@ -13,6 +13,14 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: 'AeroLight — Aluminium Carports & Bin Shelters',
   description: 'Premium aluminium carports and bin shelters. PV-ready, EV-ready, engineered for Nordic snow & wind. 10-year warranty.',
+  icons: {
+    icon: [
+      { url: '/icon.svg', type: 'image/svg+xml' },
+    ],
+    apple: [
+      { url: '/icon.svg', type: 'image/svg+xml' },
+    ],
+  },
 };
 
 export default function RootLayout({
