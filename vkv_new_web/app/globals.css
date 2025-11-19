@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: 'Inter', system-ui, sans-serif;
+    --color-background-main: #FAFBFD;
+    --color-background-light: #F2F4F7;
+    --color-text-primary: #1E2328;
+    --color-text-secondary: #6A7280;
+    --color-text-muted: #9AA3AB;
+    --color-border: #E5E9EF;
+    --color-border-metallic: #C7CCD1;
+    --color-accent-primary: #66C84E;
+  }
+
+  body {
+    background-color: var(--color-background-main);
+    color: var(--color-text-primary);
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+  }
+}
+
